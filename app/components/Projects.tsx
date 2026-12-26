@@ -55,6 +55,34 @@ const Projects = () => {
           <ProjectCard
             title={
               <span>
+                <a
+                  className="no-underline hover:underline ..."
+                  href="https://finsenti.streamlit.app/"
+                  target="_blank"
+                >
+                  Depressive Text Detector
+                </a>
+              </span>
+            }
+            description="A depressive text detector using Python featuring logistic regression, linear SVC, and BERT. Was presented at the AI4ALL student symposium."
+            languagesAndGithub={
+              <div className="flex flex-row items-center justify-between w-full">
+                <div className="flex flex-row items-center space-x-4">
+                  <FaPython className="text-blue-500 text-2xl hover:scale-125" />
+                  <SiStreamlit className="text-red-500 text-2xl hover:scale-125" />
+                </div>
+                <a
+                  href="https://github.com/j1mmyzz/AI4ALL-Group-13D"
+                  target="_blank"
+                >
+                  <FaGithub className="text-white text-2xl hover:scale-125" />
+                </a>
+              </div>
+            }
+          />
+          <ProjectCard
+            title={
+              <span>
                 <a className="no-underline hover:underline ...">RentProof</a>
               </span>
             }
@@ -117,36 +145,6 @@ const Projects = () => {
                   <SiStreamlit className="text-red-500 text-2xl hover:scale-125" />
                 </div>
                 <a href="https://github.com/j1mmyzz/FinSenti" target="_blank">
-                  <FaGithub className="text-white text-2xl hover:scale-125" />
-                </a>
-              </div>
-            }
-          />
-          <ProjectCard
-            title={
-              <span>
-                <Link
-                  to="hero"
-                  smooth={true}
-                  duration={500}
-                  className="cursor-pointer no-underline hover:underline ..."
-                >
-                  Personal Portfolio
-                </Link>
-              </span>
-            }
-            description="A personal website showcasing my skills and projects! You are viewing right now :)."
-            languagesAndGithub={
-              <div className="flex flex-row items-center justify-between w-full">
-                <div className="flex flex-row items-center space-x-4">
-                  <FaReact className="text-blue-500 text-2xl hover:scale-125" />
-                  <RiNextjsFill className="text-white text-2xl hover:scale-125" />
-                  <RiTailwindCssFill className="text-cyan-500 text-2xl hover:scale-125" />
-                </div>
-                <a
-                  href="https://github.com/j1mmyzz/jimeweb2025"
-                  target="_blank"
-                >
                   <FaGithub className="text-white text-2xl hover:scale-125" />
                 </a>
               </div>
